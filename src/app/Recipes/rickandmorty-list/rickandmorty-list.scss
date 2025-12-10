@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: radial-gradient(circle at center, #242424 60%, #1a1a1a 100%);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.Character-list-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+  min-height: 100vh;
+}
+
+.Character-card {
+  background: linear-gradient(145deg, #2c2c2c, #333);
+  border-radius: 14px;
+  border: 2px solid #97ce4c;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 0 12px rgba(151, 206, 76, 0.7); /* efecto portal verde */
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.Character-card:hover {
+  transform: scale(1.08) rotate(-1deg);
+  box-shadow: 0 0 20px #97ce4c, 0 0 40px rgba(151, 206, 76, 0.9);
+  cursor: pointer;
+}
+
+.Character-image {
+  width: 100%;
+  max-width: 180px;
+  border-radius: 50%; /* círculo estilo portal */
+  aspect-ratio: 1;
+  object-fit: contain; /* evita cortes */
+  margin-bottom: 0.75rem;
+  border: 3px solid #97ce4c;
+  box-shadow: 0 0 15px rgba(151, 206, 76, 0.8);
+  background-color: #000; /* relleno detrás si sobra espacio */
+}
+
+.Character-name {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #97ce4c;
+  margin-bottom: 0.5rem;
+  text-shadow: 0 0 6px #97ce4c, 2px 2px 4px #000;
+  letter-spacing: 1px;
+}
+
+.Character-status,
+.Character-species,
+.Character-location {
+  font-size: 0.95rem;
+  color: #fff;
+  margin: 0.25rem 0;
+  text-shadow: 1px 1px 3px #000;
+}
+
+button {
+  margin-top: 0.75rem;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #97ce4c, #00ffcc);
+  color: #242424;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #00ffcc, #97ce4c);
+  transform: scale(1.08);
+  box-shadow: 0 0 12px #00ffcc;
+}

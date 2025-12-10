@@ -1,0 +1,93 @@
+.Card-Container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 2rem;
+  background: radial-gradient(circle at center, #0d0d0d 60%, #1c1c1c 100%);
+}
+
+.Card-Container h1 {
+  font-size: 2.4rem;
+  font-weight: bold;
+  color: #ffeb3b; /* dorado estilo Super Saiyan */
+  margin-bottom: 1rem;
+  text-align: center;
+  text-shadow: 0 0 12px #ff9800, 2px 2px 6px #000;
+  letter-spacing: 2px;
+}
+
+.Card-Container img {
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  object-fit: contain; /* muestra toda la imagen */
+  background-color: #000; /* relleno detrás si sobra espacio */
+  border: 5px solid #ff9800;
+  box-shadow: 0 0 25px #fdd835;
+}
+
+.Card-Container img:hover {
+  transform: scale(1.08) rotate(-2deg);
+  box-shadow: 0 0 35px #ffeb3b, 0 0 60px rgba(255, 193, 7, 1);
+}
+
+.Card-Container p {
+  font-size: 1.1rem;
+  color: #e0e0e0;
+  margin: 0.4rem 0;
+  text-shadow: 1px 1px 3px #000;
+}
+
+.Card-Container strong {
+  color: #03a9f4; /* azul estilo aura de energía */
+  text-shadow: 0 0 6px #2196f3;
+}
+
+.Card-Container h3 {
+  margin-top: 1rem;
+  color: #ff5722; /* rojo intenso estilo Kaioken */
+  text-shadow: 0 0 8px #f44336;
+}
+
+.Card-Container ul {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0;
+}
+
+.Card-Container li {
+  background: linear-gradient(90deg, #2c2c2c, #1c1c1c);
+  border: 1px solid #03a9f4;
+  border-radius: 10px;
+  padding: 0.6rem;
+  margin-bottom: 0.6rem;
+  font-style: italic;
+  color: #fff;
+  text-shadow: 1px 1px 3px #000;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.Card-Container li:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 12px #03a9f4;
+}
+
+button {
+  margin-top: 1rem;
+  padding: 0.7rem 1.4rem;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #f44336, #ff9800);
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+button:hover {
+  background: linear-gradient(90deg, #ff9800, #f44336);
+  transform: scale(1.08);
+  box-shadow: 0 0 15px #ffeb3b;
+}

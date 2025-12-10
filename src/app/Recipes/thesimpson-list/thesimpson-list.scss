@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(180deg, #ffeb3b 70%, #fff176 100%); /* cielo amarillo Simpsons */
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.Character-list-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+  min-height: 100vh;
+}
+
+.Character-card {
+  background-color: #fff176; /* amarillo pastel estilo Springfield */
+  border-radius: 12px;
+  border: 3px solid #2196f3; /* azul cielo Springfield */
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.Character-card:hover {
+  transform: scale(1.08);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+  cursor: pointer;
+  background-color: #fff59d; /* tono más claro al hover */
+}
+
+.Character-image {
+  width: 100px;        /* tamaño fijo más pequeño */
+  height: 100px;       /* igual para mantener círculo */
+  border-radius: 50%;  /* círculo estilo caricatura */
+  object-fit: cover;   /* recorta bien dentro del círculo */
+  margin-bottom: 0.75rem;
+  border: 3px solid #2196f3;
+  box-shadow: 0 0 8px rgba(33, 150, 243, 0.6);
+  background-color: #fff;
+}
+
+.Character-name {
+  font-size: 1.4rem; /* más pequeño para balancear con la imagen */
+  font-weight: bold;
+  color: #2196f3;
+  margin-bottom: 0.75rem;
+  text-shadow: 1px 1px 3px #000;
+}
+
+.Character-status,
+.Character-occupation,
+.Character-gender {
+  font-size: 0.9rem;
+  color: #333;
+  margin: 0.25rem 0;
+  text-shadow: 1px 1px 2px #fff;
+}
+
+button {
+  margin-top: 0.75rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #ff9800; /* naranja estilo Donas de Homero */
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+button:hover {
+  background-color: #f57c00;
+  transform: scale(1.08);
+  box-shadow: 0 0 12px #f57c00;
+}

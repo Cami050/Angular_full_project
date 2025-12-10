@@ -1,0 +1,60 @@
+.navbar {
+  display: flex;
+  justify-content: center;  
+  align-items: center;       
+  background: linear-gradient(90deg, #242424, #333); /* fondo oscuro neutro */
+  padding: 1rem 2rem;      
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3); 
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;             
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 1.1rem;       
+  font-weight: 600;
+  padding: 0.6rem 1.2rem;    
+  border-radius: 8px;
+  transition: all 0.3s ease; 
+}
+
+/* Rick and Morty */
+.nav-links a.rick {
+  background: #97ce4c;
+  color: #242424;
+}
+.nav-links a.rick:hover {
+  background: #76b041;
+  transform: scale(1.1);
+  box-shadow: 0 0 10px #97ce4c;
+}
+
+/* Simpsons */
+.nav-links a.simpsons {
+  background: #ffeb3b;
+  color: #242424;
+}
+.nav-links a.simpsons:hover {
+  background: #fdd835;
+  transform: scale(1.1);
+  box-shadow: 0 0 10px #ffeb3b;
+}
+
+/* Dragon Ball */
+.nav-links a.dragonball {
+  background: #ff9800;
+  color: #fff;
+}
+.nav-links a.dragonball:hover {
+  background: #f57c00;
+  transform: scale(1.1);
+  box-shadow: 0 0 10px #ff9800;
+}
